@@ -21,6 +21,7 @@
 
 - [1R：マトラン](https://github.com/Umblife/dnr/wiki/08_BoD_1R)
 - [2R：洗脳されたランバート](https://github.com/Umblife/dnr/wiki/08_BoD_2R)
+- [3R：ボーンドラゴン アシュラム](https://github.com/Umblife/dnr/wiki/08_BoD_3R)
 
 ### 4人ネスト
 
