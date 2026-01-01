@@ -5,6 +5,7 @@
 - [ヘイズフロストドラゴンネスト](https://github.com/Umblife/dnr/wiki/08_FrD)
 - [逆襲！ブラックドラゴンネスト](https://github.com/Umblife/dnr/wiki/08_BD)
 - [ヘイズボーンドラゴンネスト](https://github.com/Umblife/dnr/wiki/08_BoD)
+- [ヘイズゴールドドラゴンネスト](https://github.com/Umblife/dnr/wiki/08_GlD)
 
 ## 4人ネスト
 

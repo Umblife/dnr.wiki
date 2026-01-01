@@ -23,6 +23,12 @@
 - [2R：洗脳されたランバート](https://github.com/Umblife/dnr/wiki/08_BoD_2R)
 - [3R：ボーンドラゴン アシュラム](https://github.com/Umblife/dnr/wiki/08_BoD_3R)
 
+[ヘイズゴールドドラゴンネスト](https://github.com/Umblife/dnr/wiki/08_GlD)
+
+- [1R：朽ちたサフェントラ](https://github.com/Umblife/dnr/wiki/08_GlD_1R)
+- [2R：黒衣の騎士ベルスカード](https://github.com/Umblife/dnr/wiki/08_GlD_2R)
+- [3R：堕落したゴールドドラゴン](https://github.com/Umblife/dnr/wiki/08_GlD_3R)
+
 ### 4人ネスト
 
 [セントヘイブンセイヴィア](https://github.com/Umblife/dnr/wiki/04_SHS)
