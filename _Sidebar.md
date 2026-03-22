@@ -37,3 +37,9 @@
 - [ダグラス](https://github.com/Umblife/dnr/wiki/04_SHS_2R)
 - [カーライエン](https://github.com/Umblife/dnr/wiki/04_SHS_3R)
 - [HC(変更点のみ)](https://github.com/Umblife/dnr/wiki/04_SHS_hc)
+
+[王城廃墟EXネスト](https://github.com/Umblife/dnr/wiki/04_RuinsEX)
+
+- [1R：支配されたジェミック](https://github.com/Umblife/dnr/wiki/04_RuinsEX_1R)
+- [2R：支配されたドゥームズデイコング](https://github.com/Umblife/dnr/wiki/04_RuinsEX_2R)
+- [3R：クリスタルワイバーンナクシル](https://github.com/Umblife/dnr/wiki/04_RuinsEX_3R)

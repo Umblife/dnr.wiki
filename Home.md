@@ -10,3 +10,4 @@
 ## 4人ネスト
 
 - [セントヘイブンセイヴィア](https://github.com/Umblife/dnr/wiki/04_SHS)
+- [王城廃墟EXネスト](https://github.com/Umblife/dnr/wiki/04_RuinsEX)
