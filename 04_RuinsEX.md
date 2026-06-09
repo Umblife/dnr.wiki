@@ -6,6 +6,8 @@
 
 ## 各ラウンド解説
 
+作成中。
+
 - [1R](https://github.com/Umblife/dnr/wiki/04_RuinsEX_1R)
 - [2R](https://github.com/Umblife/dnr/wiki/04_RuinsEX_2R)
 - [3R](https://github.com/Umblife/dnr/wiki/04_RuinsEX_3R)
