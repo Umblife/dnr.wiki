@@ -94,9 +94,13 @@
 
     - その場ストンプ
 
+        ![stomp](https://github.com/Umblife/dnr/wiki/gif/gld/1R_stomp.gif)
+
         ジャンプで回避
 
     - 突進ストンプ
+
+        ![stomp_rush](https://github.com/Umblife/dnr/wiki/gif/gld/1R_stomp_rush.gif)
 
         上体を持ち上げたまま一定距離突進した後ストンプ。突進にも判定があるため注意。おそらく、氷のオーラを溜めている最中に本体付近で吸引がありボスが軸合わせしている場合はこちらに派生する。
 
