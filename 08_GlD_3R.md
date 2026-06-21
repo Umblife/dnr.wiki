@@ -23,13 +23,14 @@
 
     右腕を掲げて上空に魔法陣を展開、数秒後PTメンバー複数人に光の柱のようなエフェクトが付く。しばらくすると光の柱が付いたメンバーの足元に魔法陣が展開され、魔法陣が出た3秒後からその位置を中心に広範囲のダメージゾーンが30秒間残る。ジェレイントなどでカットシーンを挟むと判定は残っているのに透明化することがあるため注意。
 
-    全員が適当に設置するとマップのほとんどが埋まるので、右腕を掲げた時点で外周である程度集まっておいて設置。
+    全員が適当に設置するとマップのほとんどが埋まるので、外周である程度集まって設置しよう。PTによっては設置位置を決めることもある、要確認。
 
-    設置地点確定後はボスは次の行動に移るため、設置後範囲外に走っている最中に鎖攻撃などが来て理不尽に被弾することがかなり多い。
+    __設置地点確定後はボスは次の行動に移るため、設置後範囲外に向かう最中に鎖攻撃などが来て被弾することがかなり多い。__
 
-    ![magic_circle_combo](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo.gif)
+    |![magic_circle_combo_1](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_1.gif)|![magic_circle_combo_2](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_2.gif)|
+    |![magic_circle_combo_3](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_3.gif)|![magic_circle_combo_4](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_4.gif)|
 
-    設置後攻撃判定が出るまでそれなりに猶予はあるため、ダッシュで出たくなる気持ちを抑え落ち着いて対処しよう。
+    設置位置確定後にすぐダッシュすると、鎖攻撃などが来た場合にローリングがCT中で即死コンボを食らうことがある。設置後攻撃判定が出るまでそれなりに猶予はあるため、ダッシュで出たくなる気持ちを抑え、ボスから目を離さずに適切なタイミングでジャンプやローリングを使用しよう。
 
 - 槍構え
 
@@ -67,7 +68,9 @@
 
     ![chain_onearm](https://github.com/Umblife/dnr/wiki/gif/gld/3R_chain_onearm.gif)
 
-    左右どちらかの腕で顔前～尻尾付近までの広範囲を薙ぎ払う。その後薙ぎ払った範囲に爆発が発生。ジャンプ→無敵で回避するか、範囲外へ移動
+    左右どちらかの腕で顔前～尻尾付近までの広範囲を薙ぎ払う。その後薙ぎ払った範囲に爆発が発生。ジャンプ→無敵で回避するか、範囲外へ移動。
+
+    本対戦開幕は鎖が光らないため当たってもスタックも貯まらないが、ボスを少し削ると光るようになる。まぁどちらにしろ食らわないように。
 
 - 後ろ鎖薙ぎ払い→爆発
 
@@ -111,12 +114,16 @@
 
 - お手(両手)
 
+    ![ote_both](https://github.com/Umblife/dnr/wiki/gif/gld/3R_ote_both.gif)
+
     ボスの真正面のみ
 
 - お手(片手)
 
-    思ったより溜める。脇腹くらいまでは判定有り。
+    ![ote](https://github.com/Umblife/dnr/wiki/gif/gld/3R_ote.gif)
 
-- お手(交互)
+    思ったより溜める。脇腹くらいまでは判定有り。多分最序盤のみ？
 
-    片方でお手した後、もう片方でも。2回目のお手の後よく分からん円が残る。近づかないのが吉。
+    ![ote_2ren](https://github.com/Umblife/dnr/wiki/gif/gld/3R_ote_2ren.gif)
+
+    少しHPを削ると片方でお手した後、もう片方でもお手をしてくる？2回目のお手の後よく分からん円が残る。近づかないのが吉。
