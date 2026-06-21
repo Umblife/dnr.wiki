@@ -31,8 +31,9 @@
 
     回避例：
 
-    |![magic_circle_combo_1](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_1.gif)|![magic_circle_combo_2](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_2.gif)|
-    |![magic_circle_combo_3](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_3.gif)|![magic_circle_combo_4](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_4.gif)|
+    ![magic_circle_combo_1](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_1.gif)![magic_circle_combo_2](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_2.gif)
+
+    ![magic_circle_combo_3](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_3.gif)![magic_circle_combo_4](https://github.com/Umblife/dnr/wiki/gif/gld/3R_magiccircle_combo_4.gif)
 
 - 槍構え
 
