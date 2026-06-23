@@ -65,7 +65,7 @@
 
 - 尻尾突き刺し(単発)
 
-    ![tail_1](https://github.com/Umblife/dnr/wiki/gif/gld/1R_tail_2.gif)
+    ![tail_1](https://github.com/Umblife/dnr/wiki/gif/gld/1R_tail_1.gif)
 
     尻尾に氷を纏い、タゲに向かって突き刺してくる。2連と違って突き刺しまではかなり早いが、こちらも尻尾の動きを見ていればそれほど回避は難しくない。
 
