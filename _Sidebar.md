@@ -43,3 +43,7 @@
 - [1R：支配されたジェミック](https://github.com/Umblife/dnr/wiki/04_RuinsEX_1R)
 - [2R：支配されたドゥームズデイコング](https://github.com/Umblife/dnr/wiki/04_RuinsEX_2R)
 - [3R：クリスタルワイバーンナクシル](https://github.com/Umblife/dnr/wiki/04_RuinsEX_3R)
+
+[パラドックスヘイズフロストドラゴンネスト](https://github.com/Umblife/dnr/wiki/04_ParaFrD)
+
+- [3R：パラドックスヘイズフロストドラゴン](https://github.com/Umblife/dnr/wiki/04_ParaFrD_3R)
