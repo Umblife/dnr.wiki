@@ -27,6 +27,7 @@
 ## 台座ギミック
 
 <!-- ![daiza](https://github.com/Umblife/dnr/wiki/gif/parafrd/3R_daiza.gif) -->
+<img alt="daiza" src="https://github.com/Umblife/dnr/wiki/gif/parafrd/3R_daiza.gif" width="226">
 
 RD本体戦にあったやつ。60%と30%で来る(が、どうやらクールタイムがあるらしく削りが早いと2回目が来ないことも)
 
